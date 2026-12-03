@@ -36,7 +36,8 @@ The workshop will usually be held **weekly** in the afternoon of **Wednesday fro
     - Speaker: Sinan Allak
 - 20.01.2027: Reflection spectrum calculation for a disk in hydrostatic equilibrium
     - Speaker: Zizeng Lv
-- 27.01.2027: TBD
+- 27.01.2027: RXTE data analysis
+    - Speaker: Bhawesh Chandwani
 
 - Next: How to use the sciserver
 - Next: Walkthrough of XMM-Newton data analysis
