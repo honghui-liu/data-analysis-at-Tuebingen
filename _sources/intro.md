@@ -30,8 +30,9 @@ The workshop will usually be held **weekly** in the afternoon of **Wednesday fro
     - Speaker: Abdurakhmon Nosirov
 - 02.12.2026: Testing Novel Atmosphere Models of Neutron Stars using Type-I X-Ray Bursts
     - Speaker: Bhawesh Chandwani
-- 09.12.2026: TBD
-- 16.12.2026: TBD
+- 09.12.2026: Statistics in X-ray data analysis
+    - Speaker: Honghui Liu
+- 16.12.2026 - 06.01.2027: **Christmas Break**
 - 13.01.2027: Ultra-luminous X-ray sources
     - Speaker: Sinan Allak
 - 20.01.2027: Reflection spectrum calculation for a disk in hydrostatic equilibrium
